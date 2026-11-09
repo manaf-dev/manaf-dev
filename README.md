@@ -32,7 +32,7 @@ I design and run production **data pipelines and lakehouse platforms on AWS and 
 **Data platforms & orchestration**
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_(Glue_·_Lambda_·_Step_Functions_·_Athena)-FF9900?style=for-the-badge&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
