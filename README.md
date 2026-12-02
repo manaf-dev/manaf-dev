@@ -1,7 +1,7 @@
 # Hi, I'm Manaf 👋
-🚀 Data & Analytics Engineer | Microsoft Certified: Fabric Data Engineer Associate | AWS Certified Cloud Practitioner
+🚀 Software & Data Engineer | Microsoft Certified: Fabric Data Engineer Associate | AWS Certified Cloud Practitioner
 
-I design and run production **data pipelines and lakehouse platforms on AWS and Microsoft Fabric**, from batch and event-driven ingestion through validated, analytics-ready models. I build **validation, reconciliation and monitoring** into every stage so data is reliable, replayable and traceable.
+I build **software and data systems** end to end: the **backend APIs** and services that capture data, and the **pipelines, lakehouses and warehouses** that turn it into something people can trust, on AWS and Microsoft Fabric. Quality is part of how I build, not a phase after it: **tests, validation, reconciliation and monitoring** go in with the code.
 
 🌐 **Portfolio:** [manafmohammed.dev](https://manafmohammed.dev)
 
@@ -9,9 +9,10 @@ I design and run production **data pipelines and lakehouse platforms on AWS and 
 
 ## 👨‍💻 About Me
 - 💼 **Data Engineer at [AmaliTech](https://amalitech.com)**, building data platforms on Microsoft Fabric for enterprise clients and on AWS for internal products
-- 🏗️ I build **medallion lakehouses** (bronze/silver/gold) with idempotent Delta Lake `MERGE` loads, watermark-based incremental ingestion, and data quality gates at every layer
+- 🏗️ I build **medallion lakehouses** (bronze/silver/gold) and **Redshift** warehouse models, with idempotent Delta Lake `MERGE` loads, watermark-based incremental ingestion, and data quality gates at every layer
+- 📈 Production monitoring: CloudWatch on Glue jobs, and a Fabric dashboard tracking refresh and run status across semantic models, pipelines, notebooks and dataflows
 - 🔐 Data governance in practice: **PII masking, deterministic tokenisation, access control** and clear documentation
-- 🔙 Previously a **Software Engineer on Data & API Platforms at mPedigree**: PostgreSQL schemas, multi-tenant data, Django REST APIs, SSO with JWT/JWKS
+- 🔙 Previously a **Software Engineer on Data & API Platforms at mPedigree**: Django REST APIs and PostgreSQL schemas for a multi-tenant platform, SSO with JWT/JWKS, and a hardened login path (OTP rate limiting, JWKS caching, Redis-backed sign-up store)
 - 🏆 Hackathon Finalist – **WeWire HackHive 1.0 (May 2025, 2nd Runner-Up)**
 - 🌍 Community Service Volunteer – **Hohoe Zongo Tech Community (HOZTEC)** (teaching coding & organizing tech events)
 - 😄 Fun fact: I seriously love memes
@@ -28,6 +29,7 @@ I design and run production **data pipelines and lakehouse platforms on AWS and 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 **Data platforms & orchestration**
 
@@ -38,13 +40,14 @@ I design and run production **data pipelines and lakehouse platforms on AWS and 
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-**BI & engineering**
+**Software, BI & engineering**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Django REST](https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ---
 
@@ -63,4 +66,4 @@ I design and run production **data pipelines and lakehouse platforms on AWS and 
 
 ---
 
-<p align="center">⚡ Turning messy source data into <b>trusted, analytics-ready platforms</b> on AWS & Microsoft Fabric ⚡</p>
+<p align="center">⚡ Building <b>APIs and data platforms people can trust</b> on AWS & Microsoft Fabric ⚡</p>
