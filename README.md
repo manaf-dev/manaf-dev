@@ -1,7 +1,7 @@
 # Hi, I'm Manaf 👋
-🚀 Software & Data Engineer | Microsoft Certified: Fabric Data Engineer Associate | AWS Certified Cloud Practitioner
+🚀 Data & Software Engineer | Microsoft Certified: Fabric Data Engineer Associate | AWS Certified Cloud Practitioner
 
-I build **software and data systems** end to end: the **backend APIs** and services that capture data, and the **pipelines, lakehouses and warehouses** that turn it into something people can trust, on AWS and Microsoft Fabric. Quality is part of how I build, not a phase after it: **tests, validation, reconciliation and monitoring** go in with the code.
+I build **data and software systems** end to end: the **backend APIs** and services that capture data, and the **pipelines, lakehouses and warehouses** that turn it into something people can trust, on AWS and Microsoft Fabric. Quality is part of how I build, not a phase after it: **tests, validation, reconciliation and monitoring** go in with the code.
 
 🌐 **Portfolio:** [manafmohammed.dev](https://manafmohammed.dev)
 
