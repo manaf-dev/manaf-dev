@@ -1,5 +1,5 @@
 # Hi, I'm Manaf 👋
-🚀 Data & Analytics Engineer | Microsoft Certified: Fabric Data Engineer Associate | AWS Certified Cloud Practitioner
+🚀 Data & Analytics Engineer | AWS Certified Data Engineer – Associate | Microsoft Certified: Fabric Data Engineer Associate
 
 I build **data platforms** end to end: the **pipelines** that bring data in, the **lakehouses and warehouses** that model it, and the **analytics** people make decisions with, on AWS and Microsoft Fabric. A backend engineering background means I bring software habits to data work. Quality is part of how I build, not a phase after it: **tests, validation, reconciliation and monitoring** go in with the code.
 
@@ -52,6 +52,7 @@ I build **data platforms** end to end: the **pipelines** that bring data in, the
 ---
 
 ## 📜 Certifications
+- **AWS Certified Data Engineer – Associate** (2026)
 - Microsoft Certified: **Fabric Data Engineer Associate** (2026)
 - **AWS Certified Cloud Practitioner** (2025)
 - Google Project Management · Google IT Automation with Python · Google IT Support Professional
