@@ -52,10 +52,10 @@ I build **data platforms** end to end: the **pipelines** that bring data in, the
 ---
 
 ## 📜 Certifications
-- **AWS Certified Data Engineer – Associate** (2026)
-- Microsoft Certified: **Fabric Data Engineer Associate** (2026)
-- **AWS Certified Cloud Practitioner** (2025)
-- Google Project Management · Google IT Automation with Python · Google IT Support Professional
+- [**AWS Certified Data Engineer – Associate**](https://www.credly.com/badges/e9c6851e-52d5-4dce-8b30-b3ffd69abc34) (2026)
+- [Microsoft Certified: **Fabric Data Engineer Associate**](https://learn.microsoft.com/api/credentials/share/en-us/ManafMohammed-4020/E4C4A436CF261D83) (2026)
+- [**AWS Certified Cloud Practitioner**](https://www.credly.com/badges/2bc2418b-deb7-466c-a19e-7398bd163c68) (2025)
+- [Google Project Management](https://www.coursera.org/account/accomplishments/specialization/certificate/EJHYAGJJGXEU) · [Google IT Automation with Python](https://www.coursera.org/account/accomplishments/specialization/certificate/9M97GTXFHCUZ) · [Google IT Support Professional](https://www.coursera.org/account/accomplishments/specialization/certificate/BXU6JG2BUMM9)
 
 ---
 
